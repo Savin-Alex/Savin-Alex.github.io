@@ -4,9 +4,7 @@ title: "Voice assistant for clinic appointments"
 lang: en
 ---
 
-[RU](../../projects/medoperator-ai.html) · [EN](./medoperator-ai.html)
-
-**October 2026 · “Точка сборки” hackathon, DBI case · Demonstration project**
+**October 2026 · Tochka Sborki hackathon, DBI case · Demonstration project**
 
 The voice assistant handles telephone enquiries and helps patients book, reschedule or cancel appointments. It also supports outbound reminders. Clinic service procedures define the conversation flow, action confirmations and when to refer an enquiry to a staff member.
 
@@ -46,4 +44,4 @@ Reduce repetitive work for reception staff and let patients resolve routine requ
 
 The demo uses the organizer's system and fictional patients. The next stage is integration with a clinic's information system, support for simultaneous calls and further work on exceptional situations before a pilot.
 
-**Technologies:** Python, Asterisk, GigaAM, Silero, GigaChat and Docker.
+**Technologies:** Python, Asterisk (SIP), local speech recognition and speech synthesis models, an LLM API and Docker.

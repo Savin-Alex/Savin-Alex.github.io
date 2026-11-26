@@ -2,8 +2,6 @@
 title: RemovePII — personal privacy gateway
 ---
 
-[RU](../../projects/removepii.html) · [EN](./removepii.html)
-
 **2026 · Personal project · Pre-beta**
 
 RemovePII is a web application for individuals that masks personal data in text and documents before they go to ChatGPT, Claude, Gemini or another AI service. When the answer comes back, the app restores the original values and erases the mapping.
@@ -18,7 +16,7 @@ People send contracts, medical letters and API keys to AI tools. Browser filters
 
 ## My contribution
 
-**IT Project Manager, solo product: specification, architecture, development and security review.**
+**Solo product: specification, architecture, development and security review.**
 
 - Wrote the specification and privacy rules before development: one person per account, no stored source text, review before sharing, no hidden data transfer.
 - Reused the tested Local PII Anonymizer engine instead of rewriting security-sensitive code.

@@ -2,8 +2,6 @@
 title: Telegram AI News — governed LLM content pipeline
 ---
 
-[RU](../../projects/telegram-ai-news.html) · [EN](./telegram-ai-news.html)
-
 **May 2026 – present · Own project · Live channel**
 
 An LLM pipeline for «ИИнтересные новости», a Russian-language Telegram channel about AI. It reads news sources, selects the stories that matter and writes short posts for people who build products with AI.
@@ -16,7 +14,7 @@ AI news channels often repost press releases or publish everything. People who b
 
 ## My contribution
 
-**IT Project Manager on a solo product: problem framing, architecture, development and operations.**
+**Solo product: problem framing, architecture, development and operations.**
 
 - Wrote the reader promise and the editorial policies on corrections, sponsorship, privacy and source trust.
 - Split the model's work into stages instead of one large prompt: fact extraction, story scoring and post writing.

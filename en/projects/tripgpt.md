@@ -4,8 +4,6 @@ title: "TripGPT — a travel plan from one request"
 lang: en
 ---
 
-[RU](../../projects/tripgpt.html) · [EN](./tripgpt.html)
-
 **September–October 2026 · Ostrovok Hackathon · Web and Telegram demo**
 
 TripGPT helps travelers plan a trip in one conversation: it finds transport and hotels, builds a day-by-day itinerary and calculates the budget. Users can compare options, change dates or preferences and receive an updated plan.

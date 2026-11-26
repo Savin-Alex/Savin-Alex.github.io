@@ -2,8 +2,6 @@
 title: AI Delivery Pipeline
 ---
 
-[RU](../../projects/ai-dev-pipeline.html) · [EN](./ai-dev-pipeline.html)
-
 **2026 · Solo portfolio project · Working local prototype**
 
 A workflow of three AI agents (planner, coder and reviewer) takes a small task from a Jira issue to a GitHub pull request, with mandatory code checks and human review.
@@ -14,7 +12,7 @@ With AI code generation, a developer usually pastes a task, gets code and checks
 
 ## My contribution
 
-**IT Project Manager on a solo project: owned the goal, plan and results, and built the prototype.**
+**Solo project: I owned the goal, the plan and the results, and built the prototype.**
 
 - Defined the goal, scope and Definition of Done; prepared the risk register and rollback plan.
 - Designed the Jira-to-pull-request workflow with two modes: a dry run that changes nothing and a controlled real run.

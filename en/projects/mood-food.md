@@ -2,8 +2,6 @@
 title: Mood&Food
 ---
 
-[RU](../../projects/mood-food.html) · [EN](./mood-food.html)
-
 **2025–2026 · Yandex Practicum, IT Project Manager program · Capstone project, team of 4 · Project defended**
 
 Mood&Food is a mobile app for waiters in a restaurant chain. A team of four took the project through the full cycle, from the brief to the solution defense.

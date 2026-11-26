@@ -2,8 +2,6 @@
 title: PII Firewall — zero-network browser extension
 ---
 
-[RU](../../projects/pii-firewall.html) · [EN](./pii-firewall.html)
-
 **2026 · Personal project · Release candidate v0.5.0**
 
 PII Firewall is a Chrome extension for AI chat users (ChatGPT, Claude, Gemini, Perplexity, Poe). It masks personal data in the browser before a prompt is sent and restores it in the answer locally.
@@ -16,7 +14,7 @@ People paste contracts, documents and bank details into AI chats. Cloud “PII f
 
 ## My contribution
 
-**IT Project Manager, solo product: problem framing, architecture, development and release preparation.**
+**Solo product: problem framing, architecture, development and release preparation.**
 
 - Chose zero network access as the core promise and limited the extension's permissions to `storage`, `activeTab` and `contextMenus`.
 - Built a dependency-free detection engine in TypeScript.

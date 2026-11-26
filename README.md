@@ -1,22 +1,20 @@
 # Alexander Savin
 
-[RU](https://savin-alex.github.io/) · [EN](https://savin-alex.github.io/en/)
+## AI Engineer
 
-## IT Project Manager
+I build AI products and run them in production, from the first user problem to launch and support. Two of my products run in production.
 
-Веду сложные AI-проекты от идеи до релиза. Отвечаю за весь путь: что делаем, что считаем готовым, как проверяем и что может пойти не так.
+Before AI, I worked 10 years in industrial engineering, including 5 years leading projects with teams of up to 15 people and 5+ contractors.
 
-До IT — пять лет руководства инженерными проектами: бюджеты до 130 млн ₽+, команды до 15 человек и 5+ подрядчиков.
+**Site:** [savin-alex.github.io](https://savin-alex.github.io/) · **CV:** [PDF](CV_AI_Engineer_EN.pdf)
 
-**Сайт:** [savin-alex.github.io](https://savin-alex.github.io/) · **Резюме:** [PDF на русском](CV_IT_PM_RU.pdf) · [English PDF](CV_IT_PM_EN.pdf)
+## Projects
 
-## Кейсы
-
-- **[TripGPT](projects/tripgpt.md)** — AI-планировщик поездок для сайта и Telegram: подбирает дорогу и отель, составляет маршрут по дням и меняет поездку в диалоге. Хакатон Островка, 2026. Результат: от запроса до плана поездки с проверкой бюджета и расписания.
-- **[Голосовой ассистент для записи в клинику](projects/medoperator-ai.md)** — запись, перенос, отмена и напоминания о приёме; перед изменением записи ассистент получает подтверждение пациента. Хакатон «Точка сборки», 2026. Результат: 13 из 20 демозвонков прошли без участия человека при цели 60%.
-- **[Multi-Agent AI Development Pipeline](projects/ai-dev-pipeline.md)** — процесс от задачи в Jira до pull request в GitHub на трёх AI-агентах; каждый прогон проходит тесты, поиск секретов и ревью человеком. Результат: прототип доводит задачу из реальной Jira до pull request.
-- **[AI Consul](projects/ai-consul.md)** — десктоп-ассистент для собеседований и встреч: расшифровывает речь в реальном времени и подсказывает ответы. Результат: максимальная задержка снизилась с 23 с до менее 1 с, зависания — с 15 до 0.
-- **Защита персональных данных для AI** — персональные данные заменяются метками до отправки текста в AI-сервис и возвращаются в ответе. Три продукта: [Local PII Anonymizer](projects/local-pii-anonymizer.md), [RemovePII](projects/removepii.md), [PII Firewall](projects/pii-firewall.md). Результат: macro F1 0.9997 на синтетических данных.
-- **[DVPhoto.me](projects/dvphoto.md)** — веб-сервис проверки фото для визовой лотереи США: 32 проверки по официальным требованиям и автоматическое исправление кадрирования и размера файла. Работает на [dvphoto.me](https://dvphoto.me). Результат: проверен на 763 фото.
-- **[Telegram AI News](projects/telegram-ai-news.md)** — пайплайн русскоязычного Telegram-канала про ИИ: собирает новости из 56 источников, отбирает важные с помощью LLM и публикует посты автоматически. Канал: [«ИИнтересные новости»](https://t.me/ainews24by7).
-- **[Mood&Food](projects/mood-food.md)** — PM/BA-кейс мобильного приложения для сети ресторанов: устав, требования, бэклог по MoSCoW, roadmap, смета и Figma-прототип. Результат: смета MVP 5,27 млн ₽, 40+ функций по приоритетам, защита перед комиссией.
+- **[Telegram AI News](en/projects/telegram-ai-news.md)**: an LLM pipeline that runs a Russian-language Telegram channel about AI. It checks RSS sources every 15 minutes, selects and writes posts with LLMs, and publishes posts from top-trust sources automatically. Result: 1,600+ subscribers. Channel: [t.me/ainews24by7](https://t.me/ainews24by7).
+- **[DVPhoto.me](en/projects/dvphoto.md)**: a web service that checks photos for the U.S. Diversity Visa lottery with 32 checks and fixes framing and file size. Live at [dvphoto.me](https://dvphoto.me). Result: one upload in 184 ms or less in 95% of cases.
+- **[Voice assistant for clinic appointments](en/projects/medoperator-ai.md)**: books, reschedules and cancels appointments by phone and asks the patient to confirm each change. Tochka Sborki hackathon, 2026. Result: 13 of 20 demo calls completed without a human (65%, target 60%).
+- **[Consul](en/projects/ai-consul.md)**: a desktop assistant for interviews and meetings that transcribes speech in real time and suggests replies. Result: worst-case transcript lag fell from about 23 s to under 1 s.
+- **PII protection for AI tools**: personal data is replaced with placeholders before text reaches an AI service and restored in the answer. Three products: [Local PII Anonymizer](en/projects/local-pii-anonymizer.md), [RemovePII](en/projects/removepii.md) ([removepii.app](https://removepii.app)) and [PII Firewall](en/projects/pii-firewall.md).
+- **SubKey**: a macOS menu bar app for API keys and paid subscriptions. AI apps run commands with stored keys but see key names only; subscriptions get a renewal reminder before each charge. Private repository.
+- **[TripGPT](en/projects/tripgpt.md)**: turns one travel request into transport, hotel options and a day-by-day itinerary, on the website or in Telegram. Hackathon by Ostrovok, 2026.
+- **[Multi-Agent AI Development Pipeline](en/projects/ai-dev-pipeline.md)**: three AI agents take a task from a Jira issue to a GitHub pull request, with tests, a secret scan and human review.

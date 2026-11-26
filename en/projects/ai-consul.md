@@ -1,12 +1,10 @@
 ---
-title: AI Consul
+title: Consul
 ---
-
-[RU](../../projects/ai-consul.html) · [EN](./ai-consul.html)
 
 **November 2025 – present · Desktop app · Prototype**
 
-AI Consul is a desktop assistant for interviews, meetings and learning sessions. It shows a live transcript and AI suggestions and processes audio on the device by default.
+Consul is a desktop assistant for interviews, meetings and learning sessions. It shows a live transcript and AI suggestions and processes audio on the device by default.
 
 ## The challenge
 
@@ -40,7 +38,7 @@ Conversation assistants usually send audio to the cloud and hide their failures.
 - The cloud is only a backup that the user chooses, and the interface shows when it is in use.
 
 <figure class="demo-figure">
-<iframe class="demo-frame demo-consul" src="{{ '/demos/ai-consul.html' | relative_url }}" title="Interactive demo: AI Consul live session" loading="lazy"></iframe>
+<iframe class="demo-frame demo-consul" src="{{ '/demos/ai-consul.html' | relative_url }}" title="Interactive demo: Consul live session" loading="lazy"></iframe>
 <figcaption style="font-size:.9em;color:#667085;margin-top:.4em;">Interactive live-session animation: transcript, audio waveforms, and suggestion generation. <a href="{{ '/demos/ai-consul.html' | relative_url }}" target="_blank" rel="noopener">Open full screen ↗</a></figcaption>
 </figure>
 

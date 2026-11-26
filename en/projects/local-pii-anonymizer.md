@@ -2,8 +2,6 @@
 title: Local PII Anonymizer
 ---
 
-[RU](../../projects/local-pii-anonymizer.html) · [EN](./local-pii-anonymizer.html)
-
 **2026 · Personal project · Technical MVP**
 
 Local PII Anonymizer is an offline service that replaces personal and medical data in Russian and English documents with reversible pseudonyms. It is designed for legal, HR and clinical teams that prepare confidential documents for external language models.
@@ -16,7 +14,7 @@ Off-the-shelf anonymization tools usually run in the cloud, so the data goes to 
 
 ## My contribution
 
-**IT Project Manager, solo project: problem framing, architecture, development and quality.**
+**Solo project: problem framing, architecture, development and quality.**
 
 - Framed the problem for legal, HR and healthcare use and defined two modes: reversible pseudonymization and irreversible de-identification under HIPAA Safe Harbor.
 - Designed multi-stage detection: checksums first, then Presidio and spaCy models, with a local language model when needed.

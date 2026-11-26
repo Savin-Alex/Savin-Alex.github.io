@@ -2,8 +2,6 @@
 title: DVPhoto.me — trust-first computer vision
 ---
 
-[RU](../../projects/dvphoto.html) · [EN](./dvphoto.html)
-
 **October 2025 – present · Own web service · Deployed MVP**
 
 DVPhoto.me is a web service for U.S. Diversity Visa lottery applicants. It checks the photo against the official requirements, explains the result and, when needed, fixes framing, size and file compression.
@@ -16,7 +14,7 @@ Applicants often learn too late that their photo does not meet the requirements.
 
 ## My contribution
 
-**IT Project Manager and hands-on delivery owner, from the product boundary to the launch of the service.**
+**Solo product: I owned it end to end, from the product boundary to the launch of the service.**
 
 - Set the core product rule: never present a probabilistic computer-vision result as a guarantee. So besides pass and fail, a result can also be a warning or a request for manual review.
 - Set the evaluation rules: measure before changing anything, and treat any gap between site copy and code behavior as a defect. Ran a full-cycle audit and changed the product based on its findings.
@@ -48,7 +46,7 @@ The next step is to measure the false-pass rate on real accepted and rejected ph
 
 - The fix used to pad tight crops. 4 of 10 padded files showed a visible seam, so padding and upscaling were removed: if a crop is below 600 px, the service asks for a retake.
 - Low-precision checks, such as face lighting, only warn and never block a result.
-- A paid flow with Robokassa was built and then switched off on 22 September 2026: checks and fixes are now free.
+- A paid flow was built and then switched off on 22 September 2026: checks and fixes are now free.
 
 </details>
 
