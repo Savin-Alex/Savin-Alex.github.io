@@ -18,3 +18,16 @@ defaults:
       path: "en"
     values:
       lang: en
+  # The old Russian pages stay online but are closed from search indexing.
+  - scope:
+      path: "projects"
+    values:
+      noindex: true
+  - scope:
+      path: "evidence/mood-risk-register.md"
+    values:
+      noindex: true
+  - scope:
+      path: "evidence/pipeline-status-report.md"
+    values:
+      noindex: true
